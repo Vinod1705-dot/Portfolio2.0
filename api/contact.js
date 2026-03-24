@@ -1,8 +1,8 @@
 import { createClient } from '@supabase/supabase-js';
 
 // Initialize Supabase
-const supabaseUrl = process.env.SUPABASE_URL;
-const supabaseKey = process.env.SUPABASE_ANON_KEY;
+const supabaseUrl = process.https://hqqwsxidoadoakttutwu.supabase.co;
+const supabaseKey = process.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhxcXdzeGlkb2Fkb2FrdHR1dHd1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQyNzkzNTgsImV4cCI6MjA4OTg1NTM1OH0.Noyk5bY_EzsDD1ncKNAvokKTdM2AutuMbi27-5dXQiA;
 const supabase = createClient(supabaseUrl, supabaseKey);
 
 export default async function handler(req, res) {
